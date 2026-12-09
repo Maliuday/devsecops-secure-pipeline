@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+coverage/
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
