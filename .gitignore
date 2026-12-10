@@ -8,3 +8,4 @@ coverage/
 terraform.tfstate
 terraform.tfstate.*
 .terraform/
+trivy-report.json
