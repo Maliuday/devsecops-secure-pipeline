@@ -1,0 +1,9 @@
+{
+  "name": "devsecops-secure-pipeline",
+  "version": "1.0.0",
+  "description": "Secure Node.js application for DevSecOps pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
