@@ -9,3 +9,6 @@ terraform.tfstate
 terraform.tfstate.*
 .terraform/
 trivy-report.json
+trivy-fs-report.json
+trivy-image-report.json
+logs/*.log
